@@ -85,7 +85,7 @@ def search(bd,s,nc,d,a,b,p):
 def choose(bd,s,nc):
  ms=gen(bd,s)
  if len(ms)==1:return ms[0],0
- budget=4000 if sum(map(int.bit_count,bd))<=8 else 1500
+ budget=8000 if sum(map(int.bit_count,bd))<=8 else 3000
  LIM[0]=budget*3;TT.clear();best=ms[0];bv=-INF
  for d in range(1,60):
   N[0]=0;cur=None;cv=-INF
